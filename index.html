@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firebase Auth + Database</title>
+    <link rel="stylesheet"  href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="master_cont">
+        <div>
+        </div>
+        <div class="card">
+            <div id="auth-section">
+                <h2>manuel</h2>
+                <p>Ingresa tus credenciales para continuar</p>
+                <div class="cont_credenc">
+                    <div class="cont_email">
+                        <input autocomplete="off" type="email" id="auth-email" placeholder="Correo electrónico" required>
+                    </div>
+                    <div class="cont_pass">
+                        <input autocomplete="off" type="password" id="auth-pass" placeholder="Contraseña (mín. 6 caracteres)" required>
+                        <button type="button" id="toggle-pass">view</button>
+
+                </div>
+                    <div class="cont_register">
+                        <button id="btn-login">Entrar</button>
+                        <button id="btn-registro" style="background-color: #4CAF50;">Registrarse</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="data-section" class="hidden">
+                <h2>Panel de Usuario</h2>
+                
+                <div id="datos-guardados">
+                    <p>Cargando tus datos...</p>
+                </div>
+                
+                <hr>
+                <h3>Actualizar Información</h3>
+                <form id="registroForm">
+                    <input autocomplete="off" type="text" id="item-tipo" placeholder="Item-Name" required>
+                    <input autocomplete="off" type="text" id="nombre" placeholder="Nombre" required>
+                    <input autocomplete="off" type="text" id="apellido" placeholder="Apellido" required>
+                    <input autocomplete="off" type="number" id="edad" placeholder="Edad" required>
+                    <button type="submit">Guardar Cambios</button>
+                </form>
+                
+                <br>
+                <button id="btn-logout" style="background-color: #ff5252;">Cerrar Sesión</button>
+            </div>
+        </div>
+        <div>
+        </div>    
+    </div>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
